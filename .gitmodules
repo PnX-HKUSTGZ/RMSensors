@@ -1,3 +1,7 @@
 [submodule "core/realsense-ros"]
 	path = core/realsense-ros
 	url = https://github.com/realsenseai/realsense-ros.git
+[submodule "core/OrbbecSDK_ROS2"]
+	path = core/OrbbecSDK_ROS2
+	url = git@github.com:PnX-HKUSTGZ/OrbbecSDK_ROS2.git
+	branch = v2-main
